@@ -1,0 +1,5 @@
+function playSound(animal) {
+  let sound = document.getElementById(animal);
+  sound.currentTime = 0;
+  sound.play();
+}

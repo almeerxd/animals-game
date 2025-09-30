@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>أصوات الحيوانات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="animal" onclick="playSound('cat')">
+      <img src="images/cat.png" alt="قطة">
+      <p>قطة</p>
+    </div>
+
+    <div class="animal" onclick="playSound('cow')">
+      <img src="images/cow.png" alt="بقرة">
+      <p>بقرة</p>
+    </div>
+
+    <div class="animal" onclick="playSound('dog')">
+      <img src="images/dog.png" alt="كلب">
+      <p>كلب</p>
+    </div>
+  </div>
+
+  <audio id="cat" src="sounds/cat.mp3"></audio>
+  <audio id="cow" src="sounds/cow.mp3"></audio>
+  <audio id="dog" src="sounds/dog.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

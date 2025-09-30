@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 180px);
+  gap: 25px;
+}
+
+.animal {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+  padding: 10px;
+}
+
+.animal:hover {
+  transform: scale(1.08);
+}
+
+.animal img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.animal p {
+  margin: 10px 0 0 0;
+  font-weight: bold;
+  font-size: 18px;
+}
